@@ -1,0 +1,19 @@
+target,qubits,native_entangler,all_gate_bias,idle_rate,one_sided_mean_F_pct,staircase_search_mean_F_pct
+Gaussian,12,RXX,0,0.0003,96.93,97.28
+Gaussian,12,RXX,0,0.001,96.52,97.24
+Gaussian,12,RXX,0,0.0036,95.05,97.24
+TFIM h=0.5,12,RXX,0,0.0003,88.08,89.87
+TFIM h=0.5,12,RXX,0,0.001,81.97,87.46
+TFIM h=0.5,12,RXX,0,0.0036,65.44,80.54
+TFIM h=1,12,RXX,0,0.0003,89.57,91.61
+TFIM h=1,12,RXX,0,0.001,83.06,89.59
+TFIM h=1,12,RXX,0,0.0036,63.67,83.63
+TFIM h=1.5,12,RXX,0,0.0003,90.97,95.23
+TFIM h=1.5,12,RXX,0,0.001,84.31,93.89
+TFIM h=1.5,12,RXX,0,0.0036,64.08,89.17
+"MPS, bond 2",12,RXX,0,0.0003,91.58,93.78
+"MPS, bond 2",12,RXX,0,0.001,87.58,92.71
+"MPS, bond 2",12,RXX,0,0.0036,74.47,88.75
+"MPS, bond 3",12,RXX,0,0.0003,86.65,87.78
+"MPS, bond 3",12,RXX,0,0.001,82.71,86.19
+"MPS, bond 3",12,RXX,0,0.0036,70.13,80.68

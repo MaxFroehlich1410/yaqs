@@ -1,0 +1,56 @@
+target,qubits,beta,idle_rate,winning_layout,best_observed_F_pct,RXX_count,two_qubit_depth
+Mixed-field Ising,50,1,0,Brickwork,96.268,83,4
+Mixed-field Ising,50,1,0.0003,Brickwork,96.241,83,4
+Mixed-field Ising,50,1,0.001,Brickwork,96.197,80,4
+TFIM h=2,50,1,0,Two-sided,97.330,66,61
+TFIM h=2,50,1,0.0003,Brickwork,96.796,88,4
+TFIM h=2,50,1,0.001,Brickwork,96.618,88,4
+Schwinger,50,1,0,Two-sided,86.619,98,66
+Schwinger,50,1,0.0003,Brickwork,86.449,98,4
+Schwinger,50,1,0.001,Brickwork,86.399,98,4
+Rydberg,50,1,0,One-sided,85.907,97,97
+Rydberg,50,1,0.0003,Segmented,72.743,97,24
+Rydberg,50,1,0.001,Brickwork,71.182,93,4
+Mixed-field Ising,100,1,0,Two-sided,93.108,140,80
+Mixed-field Ising,100,1,0.0003,Brickwork,92.948,152,4
+Mixed-field Ising,100,1,0.001,Brickwork,92.908,190,4
+TFIM h=2,100,1,0,Two-sided,94.611,136,130
+TFIM h=2,100,1,0.0003,Brickwork,93.176,183,4
+TFIM h=2,100,1,0.001,Brickwork,93.032,191,4
+Schwinger,100,1,0,Two-sided,74.565,198,142
+Schwinger,100,1,0.0003,Brickwork,74.347,197,4
+Schwinger,100,1,0.001,Brickwork,74.301,198,4
+XXZ,100,1,0,Brickwork,76.284,152,4
+XXZ,100,1,0.0003,Brickwork,76.199,152,4
+XXZ,100,1,0.001,Brickwork,76.048,151,4
+Rydberg,100,1,0,One-sided,73.462,197,197
+Rydberg,100,1,0.0003,Segmented,50.889,195,25
+Rydberg,100,1,0.001,Brickwork,48.509,189,4
+Mixed-field Ising,50,0,0,Brickwork,84.826,49,2
+Mixed-field Ising,50,0,0.001,Brickwork,84.816,49,2
+TFIM h=2,50,0,0,Brickwork,83.285,62,4
+TFIM h=2,50,0,0.001,Brickwork,83.071,49,2
+Mixed-field Ising,150,1,0,Two-sided,90.070,216,164
+Mixed-field Ising,150,1,0.0003,Brickwork,89.830,262,4
+Mixed-field Ising,150,1,0.001,Brickwork,89.752,262,4
+TFIM h=2,150,1,0,Two-sided,91.966,210,108
+TFIM h=2,150,1,0.0003,Brickwork,89.989,278,4
+TFIM h=2,150,1,0.001,Brickwork,89.713,278,4
+Mixed-field Ising,200,1,0,Two-sided,87.131,292,223
+Mixed-field Ising,200,1,0.0003,Brickwork,86.836,348,4
+Mixed-field Ising,200,1,0.001,Brickwork,86.762,366,4
+TFIM h=2,200,1,0,Two-sided,89.390,281,143
+TFIM h=2,200,1,0.0003,Brickwork,86.860,374,4
+TFIM h=2,200,1,0.001,Brickwork,86.489,381,4
+Mixed-field Ising,300,1,0,Two-sided,81.565,436,330
+Mixed-field Ising,300,1,0.0003,Brickwork,81.007,581,4
+Mixed-field Ising,300,1,0.001,Brickwork,80.991,576,4
+TFIM h=2,300,1,0,Two-sided,84.448,438,332
+TFIM h=2,300,1,0.0003,Brickwork,80.560,586,4
+TFIM h=2,300,1,0.001,Brickwork,80.418,584,4
+Mixed-field Ising,400,1,0,Two-sided,76.330,588,296
+Mixed-field Ising,400,1,0.0003,Brickwork,75.676,765,4
+Mixed-field Ising,400,1,0.001,Brickwork,75.664,767,4
+TFIM h=2,400,1,0,Two-sided,79.796,581,294
+TFIM h=2,400,1,0.0003,Brickwork,75.038,773,4
+TFIM h=2,400,1,0.001,Brickwork,74.797,794,4

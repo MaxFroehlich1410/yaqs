@@ -1,0 +1,13 @@
+two_qubit_depth,central_entropy_bits,channel,beta,idle_rate,density_operator_cpu_s_at_0.1pp_or_bound,timing_qualifier,density_operator_bond_cap,trajectory_cpu_s_at_0.1pp_estimated,trajectory_cpu_s_at_1pp
+4,1.9,RXX dephasing; ideal single-qubit gates,1,0.0003,1,under,16,14,0.1
+4,1.9,all-gate Pauli,0,0,1,under,16,24,0.2
+6,2.4,RXX dephasing; ideal single-qubit gates,1,0.0003,1,under,64,30,0.3
+6,2.4,all-gate Pauli,0,0,1,under,64,47,0.5
+8,3.0,RXX dephasing; ideal single-qubit gates,1,0.0003,25,measured,256,53,0.5
+8,3.0,all-gate Pauli,0,0,34,measured,256,101,1.0
+10,3.5,RXX dephasing; ideal single-qubit gates,1,0.0003,2459,measured,1024,316,3.2
+10,3.5,all-gate Pauli,0,0,2236,measured,1024,640,6.4
+12,4.2,RXX dephasing; ideal single-qubit gates,1,0.0003,14775,measured,2048,6429,64
+12,4.2,all-gate Pauli,0,0,14378,measured,2048,6450,64
+14,4.8,RXX dephasing; ideal single-qubit gates,1,0.0003,21599,cap reached before accuracy,2048,44183,442
+14,4.8,all-gate Pauli,0,0,11677,cap reached before accuracy,2048,78642,786

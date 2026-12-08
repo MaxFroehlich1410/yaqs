@@ -1,0 +1,22 @@
+# Copyright (c) 2025 - 2026 Chair for Design Automation, TUM
+# All rights reserved.
+#
+# SPDX-License-Identifier: MIT
+#
+# Licensed under the MIT License
+
+filelock==3.29.1
+matplotlib==3.10.9
+numba==0.65.1
+numpy==2.4.6
+opt-einsum==3.4.0
+pdfplumber==0.11.9
+physics-tenpy==1.1.1
+psutil==7.2.2
+qiskit==2.4.1
+qiskit-aer==0.17.2
+quimb==1.15.0
+scipy==1.17.1
+threadpoolctl==3.6.0
+torch==2.14.1
+tqdm==4.67.1

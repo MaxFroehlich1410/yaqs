@@ -1,0 +1,25 @@
+target,qubits,idle_rate,unpruned_one_sided_F_pct,unpruned_best_two_sided_F_pct,selected_staircase_or_segmented_three_start_mean_F_pct,unperturbed_start_blocks,unperturbed_start_two_qubit_depth,unperturbed_start_RXX_count
+Mixed-field Ising,50,0,96.10,,96.22,,,
+Mixed-field Ising,50,0.0003,76.41,86.85,95.44,,,
+Mixed-field Ising,50,0.001,48.01,69.61,94.46,16,6,68
+Schwinger,50,0,86.57,,86.62,,,
+Schwinger,50,0.0003,59.63,72.31,84.33,,,
+Schwinger,50,0.001,28.09,48.77,82.45,12,8,98
+TFIM h=2,100,0,94.52,,94.61,,,
+TFIM h=2,100,0.0003,5.49,23.41,86.92,,,
+TFIM h=2,100,0.001,0.01,1.02,82.13,32,6,151
+Mixed-field Ising,100,0,92.88,,93.09,,,
+Mixed-field Ising,100,0.0003,38.94,60.91,91.62,,,
+Mixed-field Ising,100,0.001,8.37,25.85,90.06,32,6,139
+Rydberg,50,0,85.91,,85.91,,,
+Rydberg,50,0.0003,50.48,66.38,72.74,,,
+Rydberg,50,0.001,15.60,37.03,63.14,6,12,95
+XXZ,100,0,73.92,,74.07,,,
+XXZ,100,0.0003,35.65,51.52,73.23,,,
+XXZ,100,0.001,12.05,26.14,71.60,32,6,171
+Schwinger,100,0,74.52,,74.56,,,
+Schwinger,100,0.0003,16.95,35.11,70.53,,,
+Schwinger,100,0.001,1.35,7.67,67.32,24,8,197
+Rydberg,100,0,73.46,,73.46,,,
+Rydberg,100,0.0003,8.29,24.72,50.89,,,
+Rydberg,100,0.001,0.09,2.23,37.99,12,13,192

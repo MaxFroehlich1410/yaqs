@@ -1,0 +1,7 @@
+target,idle_rate,fitted_decay_in_units_of_1e-4_per_qubit,interpolated_qubits_at_80pct
+Mixed-field Ising,0,6.6,329
+Mixed-field Ising,0.0003,7.9,276
+Mixed-field Ising,0.001,9.3,228
+TFIM h=2,0,5.7,395
+TFIM h=2,0.0003,14.1,158
+TFIM h=2,0.001,19.3,114

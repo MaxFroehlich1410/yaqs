@@ -1,0 +1,27 @@
+{
+  "project": "https://www.overleaf.com/project/6afb7c831411d939ab7b26bc",
+  "document": "v2/main.tex",
+  "exported": "2026-12-09",
+  "files": {
+    "v2/main.tex": "e2a7f5700e86ac61602e305d110143dcc16642a32f1ab1193fad7dd0ab395b3d",
+    "v2/generated.tex": "2cb2ad8ccaf3e8ea84f231c7543ea007ea22862fb8dc4732879c774c33636638",
+    "v2/sections/appendix.tex": "4e6229e871c40160ce2947d1766a388a410c1613ce8e578dcad962cdeb9c42fe",
+    "v2/sections/appendix_construction.tex": "a9134ab1e25f803db97499f08ee329dbf6c48bbd77520d6d3dc92b1826cc6096",
+    "v2/sections/appendix_layouts.tex": "1f7c850d17fa6368561e90d14e67152f6590ff1d1474a0d1c33b84047983aad7",
+    "v2/sections/appendix_references.tex": "c58b98ef08cadad0006e3c5d0c9a6a76cb20adc9da9f983334a8fe21f5206988",
+    "v2/sections/background.tex": "dc020c7db85dd139acf5e50d5cb475a12906b65224c7cf826868d1fda73b2c1b",
+    "v2/sections/brickwork_search.tex": "c9b647536dac7c1c68b42445ab2defb2be87e99fb0de78e50040707ac4ea959d",
+    "v2/sections/discussion.tex": "41d5b5d723b81d1f047d386fe86fe93cc49c3b8ea77f326c2ae138cf5a96b920",
+    "v2/sections/framework.tex": "0f5c054698ea9c44a16440e92950a903933473cbb34eace6a495c31c78486c49",
+    "v2/sections/introduction.tex": "fba0c977655581746f925275d6819cdf912a4c75a7dce4a6f1241e1a99cb1db4",
+    "v2/sections/results.tex": "a852e9c7fa0768cd4a2fdb03acabd46d18a5e6c4c7c9b31b332c8a1255a4b0a2",
+    "v2/sections/xy_benchmark.tex": "39d090fa55a089551dd4dd6dc3761bda920537a93f24790d2b1fdb6697fdef54",
+    "v2/supplement/supplementary-methods.tex": "5eca31554c34786d96863b85e0c0df6b1ee996fd87b48ba3bc313e5820ab8ec0",
+    "v2/supplement/evaluator-costs.csv": "ebfe60ea8a63b1508b5463ea85c2e3402dd8f3b32a3f3531eb37f7c3938cd98d",
+    "v2/supplement/idle-sweep.csv": "bbc354631a6245a08ae18569490c15bac0bed5f6819b2faecad4152a29c1b6db",
+    "v2/supplement/layout-controls.csv": "246f84f44470104c0b0e1e79d83b4c0901228941ac74b2b7362d40c5485993c5",
+    "v2/supplement/layout-winners.csv": "5c8375d7c2353a120d84fdac7a8d057f34e7502529591a9802de881f8f6cc300",
+    "v2/supplement/scaling-fidelity.csv": "d398dc46664201f701fdd3bac2ea208a80e40877c0c5c1c4087b92133efec102",
+    "v2/supplement/scaling-fits.csv": "04ede801ac9d68159e486fbf47e60fa346ea3e1e78fca578978704b4ec6f20ef"
+  }
+}

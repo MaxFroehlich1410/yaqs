@@ -26,6 +26,7 @@
     ".*\\.real",
     ".*\\.tex",
     ".*\\.toml",
+    "(^|/)experiments/noisy-state-preparation/data/.*\\.csv$",
     ".*\\.yaml",
     "uv\\.lock",
     "py\\.typed",

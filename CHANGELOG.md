@@ -12,6 +12,9 @@ releases may include breaking changes.
 
 ### Added
 
+- added the
+  [noisy state preparation manuscript reproduction bundle](experiments/noisy-state-preparation/README.md)
+
 - enabled testing on Python 3.15 ([#693]) ([**@denialhaag**])
 
 ### Changed

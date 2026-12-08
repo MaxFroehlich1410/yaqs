@@ -6,6 +6,10 @@ of changes including minor and patch releases, please refer to the
 
 ## [Unreleased]
 
+To reproduce the noisy state preparation manuscript, use the isolated historical
+runtime and data in the
+[reproduction guide](experiments/noisy-state-preparation/README.md).
+
 ## [0.7.0]
 
 ### Breaking: presets

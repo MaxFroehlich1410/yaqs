@@ -42,6 +42,10 @@ needed.
   </a>
 </p>
 
+The
+[noisy state preparation reproduction guide](experiments/noisy-state-preparation/README.md)
+maps the manuscript’s experiments to their data, saved circuits and runners.
+
 ## Key Features
 
 Analog, digital, and analog–digital simulations support both noiseless and noisy

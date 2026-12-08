@@ -1,0 +1,79 @@
+[
+  {
+    "name": "runtime",
+    "archive": "archives/runtime.tar.gz",
+    "sha256": "f3cad6cef94b190a5e99c148d4a0c8d433a8922f7e237981214e6dad7b91befa",
+    "files": 173,
+    "bytes": 1005766
+  },
+  {
+    "name": "q12-cx",
+    "archive": "archives/q12-cx.tar.gz",
+    "sha256": "69bf1c7273c4f57d8b097abefd8daf60e6e5ee3266ba3b22fe5250878b53d4eb",
+    "files": 1571,
+    "bytes": 27084911
+  },
+  {
+    "name": "q12-rxx",
+    "archive": "archives/q12-rxx.tar.gz",
+    "sha256": "c7501babfa15720c50c3e716d8d163ad16fca5f837ac06d6da29e37557ea839a",
+    "files": 298,
+    "bytes": 345167
+  },
+  {
+    "name": "layout-search",
+    "archive": "archives/layout-search.tar.gz",
+    "sha256": "5ee991a141587f44f5a9c0638eead3a25843d3ec31fb385b37bd9df00a4a9abf",
+    "files": 5115,
+    "bytes": 49275761
+  },
+  {
+    "name": "scaling",
+    "archive": "archives/scaling.tar.gz",
+    "sha256": "b33a6f98d4350c59ed129624d5eb497307b9b1a9562e2480ed059d8c7fc52b75",
+    "files": 1996,
+    "bytes": 50876676
+  },
+  {
+    "name": "evaluators",
+    "archive": "archives/evaluators.tar.gz",
+    "sha256": "eaacdc43c3bac82b15bc358141deff4fc19a5b80855c33adce5c5fec29952fe5",
+    "files": 1108,
+    "bytes": 15482718
+  },
+  {
+    "name": "staircase-passes",
+    "archive": "archives/staircase-passes.tar.gz",
+    "sha256": "4bf32ca748e367a5f9f0e965701cefd6baeb77662334b3a834cc052870b600d9",
+    "files": 173,
+    "bytes": 2329269
+  },
+  {
+    "name": "xy30",
+    "archive": "archives/xy30.tar.gz",
+    "sha256": "7d7447da082870e34027b00c4598aeebb46529ed45a9e91d799713cb7ab49da9",
+    "files": 79,
+    "bytes": 7456672
+  },
+  {
+    "name": "post-quench",
+    "archive": "archives/post-quench.tar.gz",
+    "sha256": "724ed4c65fc0813cdb951eccb39f52102951be4bbb7db97d863b28503c473063",
+    "files": 331,
+    "bytes": 31193109
+  },
+  {
+    "name": "gaussian54",
+    "archive": "archives/gaussian54.tar.gz",
+    "sha256": "319c9485439470d67bc54b7c7adfb248b21ff8ad3eebb5b7f083955f1100c4b2",
+    "files": 221,
+    "bytes": 5962382
+  },
+  {
+    "name": "training-controls",
+    "archive": "archives/training-controls.tar.gz",
+    "sha256": "62d4100d55542d2a7c2393658043d94d3ca7f67f07b555cc8a3cc1c3b4e59f90",
+    "files": 1075,
+    "bytes": 16324662
+  }
+]
